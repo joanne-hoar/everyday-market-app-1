@@ -1,0 +1,11 @@
+<div class="products-page">
+  <div class="hero-section">
+    <h2>Welcome to Your Everyday Market</h2>
+    <p>Discover quality products at great prices</p>
+  </div>
+
+  <app-category-menu
+    [categories]="categoryList"
+    (categorySelected)="onCategorySelected($event)">
+  </app-category-menu>
+</div>
