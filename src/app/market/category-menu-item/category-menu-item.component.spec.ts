@@ -1,5 +1,4 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
 import { CategoryMenuItemComponent } from './category-menu-item.component';
 
 describe('CategoryMenuItemComponent', () => {
@@ -9,9 +8,8 @@ describe('CategoryMenuItemComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [CategoryMenuItemComponent]
-    })
-    .compileComponents();
-    
+    }).compileComponents();
+
     fixture = TestBed.createComponent(CategoryMenuItemComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
