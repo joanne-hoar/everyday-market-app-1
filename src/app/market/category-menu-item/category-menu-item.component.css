@@ -35,3 +35,13 @@
 .category-card:hover .category-action {
   opacity: 1;
 }
+.category-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #667eea;
+  margin: 0.5rem 0;
+}
+
+.category-card.selected .category-price {
+  color: white;
+}

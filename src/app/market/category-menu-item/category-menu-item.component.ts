@@ -7,7 +7,8 @@ import { Component, Input, Output, EventEmitter } from '@angular/core';
   styleUrls: ['./category-menu-item.component.css']
 })
 export class CategoryMenuItemComponent {
-  @Input() categoryName = '';  // Removed :string type annotation
+  @Input() categoryName = '';
+  @Input() categoryPrice?: number;  // to Add price input
   @Output() itemClicked = new EventEmitter<string>();
 
   onItemClick(): void {

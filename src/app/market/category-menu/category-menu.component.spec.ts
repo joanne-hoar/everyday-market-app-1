@@ -1,3 +1,4 @@
+/// <reference types="jasmine" />
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { CategoryMenuComponent } from './category-menu.component';
 import { CategoryMenuItemComponent } from '../category-menu-item/category-menu-item.component';
