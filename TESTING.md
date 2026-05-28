@@ -12,8 +12,8 @@
 ## Screenshot
 
 | Test | Screenshot |
-
-| Products Page | `screenshot1-products.png` |
+|---|---|
+| Products Page | ![Products Page](screenshot1-products.png) |
 
 ## Commands Used
 
